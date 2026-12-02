@@ -1,0 +1,25 @@
+{
+  "name": "WORLD CALCULATOR",
+  "short_name": "World Calc",
+  "description": "Free browser-local precision calculators, unit converters, Typing Master, YouTube creator utilities, Word & PDF converters, WhatsApp links, Username tools, and media studios.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#232428",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/logo.svg",
+      "sizes": "128x128",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
