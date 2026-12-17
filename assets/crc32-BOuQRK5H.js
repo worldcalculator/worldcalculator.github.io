@@ -1,0 +1,1 @@
+function e(e){let t=new TextEncoder().encode(e),n=4294967295;for(let e=0;e<t.length;e++){n^=t[e];for(let e=0;e<8;e++)n=n>>>1^(n&1?3988292384:0)}let r=(n^4294967295)>>>0;return{hex:r.toString(16).toUpperCase().padStart(8,`0`),unsigned:r}}export{e as t};
