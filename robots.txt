@@ -6,5 +6,5 @@ Disallow: /backups/
 Disallow: /docs/
 Disallow: /.data/
 
-Sitemap: https://world-calculator.aakashsuryavanshi834.workers.dev/sitemap-index.xml
-Sitemap: https://world-calculator.aakashsuryavanshi834.workers.dev/sitemap.xml
+Sitemap: https://worldcalculator.github.io/sitemap-index.xml
+Sitemap: https://worldcalculator.github.io/sitemap.xml
